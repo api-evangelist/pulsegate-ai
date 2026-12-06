@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PulseGate is a global software index that helps product teams, analysts, and builders discover projects and understand changes in software markets through public evidence. Operated by Dymaxio s.r.o. and founded by Lukas Nacovsky, the service aggregates public signals across repositories, stores, and launch platforms to provide a comprehensive view of the software ecosystem.
+PulseGate is a global software index that aggregates public signals from repositories, app stores, and launch platforms to provide a comprehensive, AI‑enhanced view of the software ecosystem. It helps product teams, analysts, and developers discover emerging projects, track changes, and understand market trends through publicly available evidence. Operated by Dymaxio s.r.o. and founded by Lukas Nacovsky, PulseGate combines specialized AI agents with human supervision to deliver actionable insights across the software landscape.
 
-**Areas:** Company · Software · Index · AI · Analytics · Global
+**Areas:** Company · Software · Index · Artificial Intelligence · Analytics · Global
 
 ## PulseGate on APIs.io
 
@@ -100,25 +100,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.6** — emerging · rubric 0.27.0 · scored 2026-11-22
+**Kin Score 12.3** — emerging · rubric 0.30.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 53.6 |
+| Discoverability | 60.7 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 15.8 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 2.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -127,7 +127,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | deployed |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -137,6 +137,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 18.2** — Horizontal (data, software, accessibility, platform)
 
